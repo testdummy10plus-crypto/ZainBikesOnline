@@ -5,7 +5,7 @@ index.html        the page (double-click to open)
 css/style.css     colours and fonts
 js/products.js    YOUR PRODUCT LIST: names, prices, descriptions, photos
 js/app.js         search, categories, cart, WhatsApp links
-images/           product photos from your supplier catalogue, named by part, model, code and page
+           product photos from your supplier catalogue, named by part, model, code and page
 README.txt        this guide
 privacy.html      privacy information shown from the website footer
 
